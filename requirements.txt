@@ -1,0 +1,27 @@
+# Core
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+statsmodels
+yellowbrick
+
+# Jupyter
+jupyter
+jupyterlab
+ipykernel
+
+# Performance / Data
+polars
+pyarrow
+
+# Utils
+python-dotenv
+tqdm
